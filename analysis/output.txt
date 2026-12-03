@@ -1,0 +1,46 @@
+CANADA.CA TREE TEST: RE-SCORED
+============================================================
+Participants: 6   Attempts: 30
+Success as scored by the tool:  20/30 (67%)
+Success with corrected key:     23/30 (77%)
+
+Attempts re-scored as successes (3):
+  P4 task 4: Citizenship and PR card > Get, renew or replace a PR card
+  P6 task 1: Study and Work > Extend your study permit or your status
+  P6 task 4: IRCC Applications > Renew or Replace a PR Card
+
+Outcomes (corrected):
+  direct_success    17
+  indirect_success   6
+  direct_failure     1
+  indirect_failure   6
+  First click into a correct category: 24/30
+
+PER TASK
+------------------------------------------------------------
+Task 1: Study permit runs out in two months; want to keep studying
+  success 4/6   first-click 6/6   avg time 15.2s
+  first clicks: Study and Work (6)
+Task 2: Sister lives overseas; want her to move here for good
+  success 4/6   first-click 6/6   avg time 14.5s
+  first clicks: Bring your family to Canada (5), Live in Canada Permanently (1)
+Task 3: Employer needs a nine-digit number (SIN) before first paycheque
+  success 5/6   first-click 4/6   avg time 17.4s
+  first clicks: Settling in Canada (4), Most Requested (1), IRCC Applications (1)
+Task 4: Wallet stolen with proof of permanent status (PR card) inside
+  success 6/6   first-click 4/6   avg time 25.2s
+  first clicks: Citizenship and PR card (4), Special measures (1), Passports (1)
+Task 5: Moved here last month; want to start earning money
+  success 4/6   first-click 4/6   avg time 17.9s
+  first clicks: Settling in Canada (4), Study and Work (2)
+
+DETOURS: categories that pulled people off course
+------------------------------------------------------------
+  Live in Canada Permanently   4 of 5 tasks: task 1 (2), task 2 (2), task 3 (1), task 4 (1)
+  Settling in Canada           2 of 5 tasks: task 3 (1), task 5 (1)
+  Study and Work               2 of 5 tasks: task 3 (1), task 5 (2)
+  Citizenship and PR card      1 of 5 tasks: task 3 (1)
+  IRCC Applications            1 of 5 tasks: task 3 (1)
+  Most Requested               1 of 5 tasks: task 3 (1)
+  Passports                    1 of 5 tasks: task 4 (1)
+  Special measures             1 of 5 tasks: task 4 (1)

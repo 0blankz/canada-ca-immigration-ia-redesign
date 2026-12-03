@@ -1,0 +1,31 @@
+participant,task,outcome_as_scored,first_click,final_answer,backtracked,time_seconds,path
+P1,1,direct_success,Study and Work,Study and Work,0,13.8,Study and Work
+P1,2,indirect_failure,Bring your family to Canada,Live in Canada Permanently,1,14.9,Bring your family to Canada > Sponsor your spouse or Family Member > Live in Canada Permanently
+P1,3,direct_success,Settling in Canada,Settling in Canada > Get a Social Insurance Number (SIN),0,16.2,Settling in Canada > Get a Social Insurance Number (SIN)
+P1,4,direct_success,Citizenship and PR card,Citizenship and PR card,0,26.8,Citizenship and PR card
+P1,5,direct_success,Settling in Canada,Settling in Canada > Look for a job,0,19.4,Settling in Canada > Look for a job
+P2,1,indirect_failure,Study and Work,Live in Canada Permanently,1,15.3,Study and Work > Live in Canada Permanently
+P2,2,direct_success,Live in Canada Permanently,Live in Canada Permanently > Sponsor your spouse or Family Members,0,16.3,Live in Canada Permanently > Sponsor your spouse or Family Members
+P2,3,indirect_success,Most Requested,Settling in Canada > Get a Social Insurance Number (SIN),1,14.5,Most Requested > [back] > Settling in Canada > Get a Social Insurance Number (SIN)
+P2,4,direct_success,Citizenship and PR card,Citizenship and PR card,0,27.9,Citizenship and PR card
+P2,5,indirect_success,Study and Work,Settling in Canada > Look for a job,1,20.8,Study and Work > [back] > Settling in Canada > Look for a job
+P3,1,direct_success,Study and Work,Study and Work,0,14.6,Study and Work
+P3,2,direct_success,Bring your family to Canada,Bring your family to Canada > Sponsor your spouse or Family Member,0,15.2,Bring your family to Canada > Sponsor your spouse or Family Member
+P3,3,indirect_failure,Settling in Canada,Settling in Canada > Find newcomer services in Canada,1,15.9,Settling in Canada > Get a Social Insurance Number (SIN) > Find newcomer services in Canada
+P3,4,indirect_success,Special measures,Citizenship and PR card,1,27.2,Special measures > [back] > Citizenship and PR card
+P3,5,indirect_failure,Settling in Canada,Settling in Canada > Get a Social Insurance Number (SIN),1,21.1,Settling in Canada > Find newcomer services in Canada > [back] > Settling in Canada > Look for a job > Get a Social Insurance Number (SIN)
+P4,1,indirect_failure,Study and Work,Live in Canada Permanently,1,16.1,Study and Work > Live in Canada Permanently
+P4,2,direct_success,Bring your family to Canada,Bring your family to Canada > Sponsor your spouse or Family Member,0,13.7,Bring your family to Canada > Sponsor your spouse or Family Member
+P4,3,direct_success,Settling in Canada,Settling in Canada > Get a Social Insurance Number (SIN),0,13.9,Settling in Canada > Get a Social Insurance Number (SIN)
+P4,4,direct_failure,Citizenship and PR card,"Citizenship and PR card > Get, renew or replace a PR card",0,28.1,"Citizenship and PR card > Get, renew or replace a PR card"
+P4,5,direct_success,Settling in Canada,Settling in Canada > Look for a job,0,19.0,Settling in Canada > Look for a job
+P5,1,indirect_success,Study and Work,Study and Work,1,15.7,Study and Work > Extend your study permit or your status > [back] > Study and Work
+P5,2,indirect_failure,Bring your family to Canada,Live in Canada Permanently,1,15.9,Bring your family to Canada > Sponsor your spouse or Family Member > Live in Canada Permanently
+P5,3,direct_success,Settling in Canada,Settling in Canada > Get a Social Insurance Number (SIN),0,15.4,Settling in Canada > Get a Social Insurance Number (SIN)
+P5,4,direct_success,Citizenship and PR card,Citizenship and PR card,0,26.5,Citizenship and PR card
+P5,5,direct_success,Settling in Canada,Settling in Canada > Look for a job,0,19.7,Settling in Canada > Look for a job
+P6,1,direct_failure,Study and Work,Study and Work > Extend your study permit or your status,0,16.0,Study and Work > Extend your study permit or your status
+P6,2,direct_success,Bring your family to Canada,Bring your family to Canada > Sponsor your spouse or Family Member,0,10.8,Bring your family to Canada > Sponsor your spouse or Family Member
+P6,3,indirect_success,IRCC Applications,Settling in Canada > Get a Social Insurance Number (SIN),1,28.5,IRCC Applications > [back] > Study and Work > [back] > Study and Work > [back] > Citizenship and PR card > [back] > Live in Canada Permanently > [back] > Settling in Canada > Get a Social Insurance Number (SIN)
+P6,4,indirect_failure,Passports,IRCC Applications > Renew or Replace a PR Card,1,14.8,Passports > [back] > Live in Canada Permanently > [back] > IRCC Applications > Renew or Replace a PR Card
+P6,5,direct_failure,Study and Work,Study and Work > Open Work permit,0,7.3,Study and Work > Open Work permit
